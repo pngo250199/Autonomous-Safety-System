@@ -313,6 +313,6 @@ Custom image-processing logic should be validated separately from the baseline v
 
 The original HDMI/VDMA hardware and software reference design is provided by **Digilent**. Retain the upstream license, notices, and attribution when redistributing source code. The exact upstream repository URL and revision were not supplied in the validation notes and should be added when known.
 
-- [Autonomous Explorer Car](https://github.com/pngo250199/zybo_with_cnn) - main embedded integration and CNN project.
+- [Autonomous Safety System](https://github.com/pngo250199/zybo_with_cnn) - main embedded integration and CNN project.
 - [FPGA-Accelerated Video Imaging](https://github.com/pngo250199/Hardware-software-co-design-with-FPGAs) - separate C, NEON, and FPGA Sobel benchmarking project.
 - [Engineering portfolio](https://pngo250199.github.io/) - project overview and supporting evidence.
