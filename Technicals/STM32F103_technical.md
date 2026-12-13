@@ -295,4 +295,4 @@ These are future validation objectives, not claims of implemented safety guarant
 
 This subsystem demonstrates bare-metal embedded C, CMSIS register-level programming, GPIO and timer configuration, UART bring-up, sensor interfacing, PWM motor actuation, and incremental hardware/software validation. Partitioning low-level control from higher-level vision processing allows each processor's workload to be developed and measured independently.
 
-[Return to the main Autonomous Explorer Car project](https://github.com/pngo250199/zybo_with_cnn)
+[Return to the main Autonomous Safety System Project](https://github.com/pngo250199/zybo_with_cnn)
